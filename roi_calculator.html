@@ -406,7 +406,7 @@
   <!-- Methodology -->
   <div class="method">
     <p class="method-label">Methodology &amp; Sources</p>
-    <p>Calculations assume 2,000 working hours per year per researcher and 48 working weeks. The conservative time-savings default (2.2 hrs/week) is drawn from <a href="https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity" target="_blank" rel="noopener">Federal Reserve research (St. Louis Fed, 2025)</a>, which found generative AI users save an average of 5.4% of work hours &mdash; roughly 2.2 hours per week. The moderate tier reflects an internal Instacart benchmark (33% operational velocity gain, 2023&ndash;2025). The high-adoption tier is supported by <a href="https://www.nber.org/papers/w31161" target="_blank" rel="noopener">NBER (2025)</a> findings of up to 34% productivity improvement for less-experienced workers.</p>
+    <p>Calculations assume 2,000 working hours per year per researcher and 48 working weeks. The conservative time-savings default (2.2 hrs/week) is drawn from <a href="https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity" target="_blank" rel="noopener">Federal Reserve research (St. Louis Fed, 2025)</a>, which found generative AI users save an average of 5.4% of work hours &mdash; roughly 2.2 hours per week. The moderate tier (4 hrs/week) is an illustrative midpoint between the Federal Reserve average and the NBER high-adoption finding, not a measured result. The high-adoption tier is supported by <a href="https://www.nber.org/papers/w31161" target="_blank" rel="noopener">NBER (2025)</a> findings of up to 34% productivity improvement for less-experienced workers.</p>
     <p>UXR-specific adoption data: <a href="https://maze.co/resources/user-research-report/" target="_blank" rel="noopener">Maze Future of User Research Report 2026</a> &mdash; 69% of researchers now use AI in projects (+19% YoY). Capability and ROI-multiplier framing: <a href="https://www.bcg.com/capabilities/artificial-intelligence" target="_blank" rel="noopener">BCG</a> and <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener">McKinsey State of AI</a>.</p>
     <p>Currency conversions use approximate fixed rates for illustration only; final engagement quotes are provided in your preferred currency. Year 1 ROI does not include quality compound, risk mitigation, or talent positioning value &mdash; these are upside, not floor. Engagement recommendations are based on team size; final scoping depends on tooling environment, regulatory context (EU AI Act, GDPR), and team baseline (calibrated via the free Team Baseline Assessment). Full citations available in the ROI Framework PDF on request.</p>
   </div>
@@ -473,7 +473,7 @@
       }
       function hoursHelper(h) {
         if (h <= 2.2) return 'Conservative \u2014 Federal Reserve baseline (2.2 hrs/wk average for knowledge workers)';
-        if (h <= 4)   return 'Moderate \u2014 aligned with the Instacart 33% velocity-gain benchmark';
+        if (h <= 4)   return 'Moderate \u2014 between the Federal Reserve average (2.2 hrs/wk) and NBER\u2019s high-adoption finding';
         return 'High-adoption \u2014 supported by NBER\u2019s 34% productivity finding for less-experienced staff';
       }
 
